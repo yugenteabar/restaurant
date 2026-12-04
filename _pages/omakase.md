@@ -10,7 +10,7 @@ title: Omakase
 yugen_omakase_title: Yūgen Omakase
 yugen_omakase_image: /assets/images/Omakase22.jpg
 yugen_omakase_text: |
-  Embark on a sensory journey with Yūgen Omakase, where contemporary Japanese and Australian culinary techniques blend seamlessly. With only 6 seats at our intimate mezzanine bar, Chef Samuel Chee and our expert Sushi Chefs guide you through a personalized, multi-course exploration of the finest seasonal and ocean-fresh produce. Each bite-sized course is prepared right before your eyes, offering an immersive dining experience.
+  Embark on a sensory journey with Yūgen Omakase, where contemporary Japanese and Australian culinary techniques blend seamlessly. With only 6 seats at our intimate mezzanine bar, our expert Sushi Chefs guide you through a personalized, multi-course exploration of the finest seasonal and ocean-fresh produce. Each bite-sized course is prepared right before your eyes, offering an immersive dining experience.
 
   Proudly awarded Two Hats for the fifth consecutive year in the 2027 Good Food Guide Awards, Yūgen Omakase offers an unforgettable dining experience that celebrates craftsmanship, precision, and is complemented by elevated beverage pairings.
 
@@ -44,7 +44,6 @@ yugen_omakase_terms_text: |
 
   Credit card payments will incur a processing fee Mastercard / Visa 1.2% - Amex/ Other 1.6%.
 yugen_nidaime_title: ''
-yugen_nidaime_image: ''
 yugen_nidaime_text: ''
 yugen_nidaime_price: ''
 yugen_nidaime_beverage_pairing: ''
