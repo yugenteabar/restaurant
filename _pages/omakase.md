@@ -24,8 +24,8 @@ yugen_omakase_availability: |-
   November & December 2026 Reservations are now open.
 yugen_omakase_book_text: BOOK NOVEMBER & DECEMBER
 yugen_omakase_book_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=775147&utm_source=external&utm_medium=referral&utm_campaign=shared'
-yugen_omakase_second_book_text: JANUARY & FEBRUARY COMING SOON
-yugen_omakase_second_book_link: ''
+yugen_omakase_second_book_text: BOOK JANUARY & FEBRUARY
+yugen_omakase_second_book_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=873863&utm_source=external&utm_medium=referral&utm_campaign=shared'
 yugen_omakase_waitlist_button_text: OMAKASE WAITLIST
 yugen_omakase_waitlist_button_link: 'https://mailchi.mp/1679dc94ed6a/yugen-omakase'
 yugen_omakase_popup_title: Yugen Dining Omakase
