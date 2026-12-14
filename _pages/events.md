@@ -50,9 +50,13 @@ events:
     event_title: FESTIVE TRADING HOURS
     event_description: |-
       Christmas Eve: Open
+
       Christmas Day - Monday 28 December: CLOSED
+
       Tuesday 29 December - New Year’s Eve: Open
+
       New Year’s Day: CLOSED
+
       Saturday 2 January: Normal hours resume
 _template: events
 ---
