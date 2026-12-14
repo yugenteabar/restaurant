@@ -46,6 +46,14 @@ events:
     event_extra_info: ''
     button_text: BOOK NOW
     button_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=838591&utm_source=external&utm_medium=referral&utm_campaign=shared'
+  - event_image: /assets/images/LoRes%20220908%20-%20Yugen%20-0895%20Gareth%20Sobey%20Photography.jpg
+    event_title: Festive Trading Hours
+    event_description: |-
+      Christmas Eve: Open
+      Christmas Day - Monday 28 December: CLOSED
+      Tuesday 29 December - New Year’s Eve: Open
+      New Year’s Day: CLOSED
+      Saturday 2 January: Normal hours resume
 _template: events
 ---
 
