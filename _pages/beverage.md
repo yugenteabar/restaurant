@@ -25,7 +25,7 @@ menus:
   - menu_title: 'Bar Menu     |          '
     menu_pdf: /assets/images/YUGEN_BAR_11.pdf
   - menu_title: '|       Wine & Sake Menu'
-    menu_pdf: /assets/images/Yugen_Wine-and-Sake-112.pdf
+    menu_pdf: /assets/images/Yugen_Wine-and-Sake_012.pdf
 _template: beverage
 ---
 
