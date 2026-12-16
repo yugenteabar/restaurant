@@ -21,11 +21,13 @@ yugen_omakase_beverage_pairing: $150 per person
 yugen_omakase_availability: |-
   Yūgen Omakase is available for dinner Wednesday to Sunday at 7:00pm.
 
-  November & December 2026 Reservations are now open.
-yugen_omakase_book_text: BOOK NOVEMBER & DECEMBER
-yugen_omakase_book_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=775147&utm_source=external&utm_medium=referral&utm_campaign=shared'
-yugen_omakase_second_book_text: BOOK JANUARY & FEBRUARY
-yugen_omakase_second_book_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=873863&utm_source=external&utm_medium=referral&utm_campaign=shared'
+  January & February 2027 Reservations are now open.
+
+  March & April Reservation will be released Wednesday 3rd February at 12pm.
+yugen_omakase_book_text: BOOK JANUARY & FEBRUARY
+yugen_omakase_book_link: 'https://www.opentable.com.au/booking/experiences-availability?rid=170390&restref=170390&experienceId=873863&utm_source=external&utm_medium=referral&utm_campaign=shared'
+yugen_omakase_second_book_text: COMING SOON MARCH & APRIL
+yugen_omakase_second_book_link: ''
 yugen_omakase_waitlist_button_text: OMAKASE WAITLIST
 yugen_omakase_waitlist_button_link: 'https://mailchi.mp/1679dc94ed6a/yugen-omakase'
 yugen_omakase_popup_title: Yugen Dining Omakase
@@ -41,8 +43,6 @@ yugen_omakase_terms_text: |
   No shows or cancellations less than 48 hours in advance will be charged a $285 cancellation fee per person.
 
   Please note a 10% surcharge apply on Sunday and 15% on public holidays.
-
-  Credit card payments will incur a processing fee Mastercard / Visa 1.2% - Amex/ Other 1.6%.
 yugen_nidaime_title: ''
 yugen_nidaime_text: ''
 yugen_nidaime_price: ''
